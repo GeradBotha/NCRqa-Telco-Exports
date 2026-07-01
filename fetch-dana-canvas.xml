@@ -1,0 +1,12 @@
+<fetch>
+  <entity name="canvasapp">
+    <attribute name="canvasappid" />
+    <attribute name="name" />
+    <attribute name="displayname" />
+    <attribute name="ownerid" />
+    <filter type="or">
+      <condition attribute="ownerid" operator="eq" value="712d8781-3799-ee11-be37-00224898ad43" />
+      <condition attribute="ownerid" operator="eq" value="183cedc1-abf7-ef11-bae2-6045bde4a6c4" />
+    </filter>
+  </entity>
+</fetch>

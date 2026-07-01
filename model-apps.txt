@@ -1,0 +1,40 @@
+﻿Connected as AA_Gerad.Botha@works.co.nz
+Retrieving model-driven apps...
+Found 9 model-driven app(s):
+
+  Awards and Recognition Administration App (Saved - Not Published)
+    App ID: 186f2ba4-9332-ef11-8e4e-00224896bc98
+    Unique Name: mpa_AwardsandRecognitionAdministrationAp
+
+  Dataverse Accelerator App (Saved - Not Published)
+    App ID: af05d590-0a96-ee11-be37-00224893b782
+    Unique Name: cat_DataverseCompanionApp
+
+  Employee Experience Localization Admin App (Saved - Not Published)
+    App ID: d678724e-9332-ef11-8e4e-00224896bc98
+    Unique Name: mpa_EELocalizationAdminApp
+
+  Minor Works Manager
+    App ID: e0c4fa0e-26fd-4201-9027-964629a64cff
+    Unique Name: cr9bf_MinorWorksManager
+
+  Package Management View (Saved - Not Published)
+    App ID: 9fd37057-0c96-ee11-be37-00224893b782
+    Unique Name: mspcat_CatalogPackageManagementViewer
+
+  Power Pages Management (Saved - Not Published)
+    App ID: 8776cec3-0b96-ee11-be37-00224893b782
+    Unique Name: mspp_PowerPageManagement
+
+  Power Platform Environment Settings (Saved - Not Published)
+    App ID: 378323da-a47d-ef11-ac20-6045bde5f1ae
+    Unique Name: PowerPlatformEnvironmentSettings
+
+  Risk and Opportunity Register
+    App ID: ab9c1ab7-1f4d-476d-ad9c-e0ce13e90457
+    Unique Name: soldev_RiskandOpportunityRegister
+
+  Solution Health Hub (Saved - Not Published)
+    App ID: 983fcc36-0996-ee11-be37-00224893b782
+    Unique Name: msdyn_SolutionHealthHub
+

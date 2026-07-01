@@ -1,0 +1,10 @@
+<fetch>
+  <entity name="systemuser">
+    <attribute name="systemuserid" />
+    <attribute name="fullname" />
+    <attribute name="internalemailaddress" />
+    <filter type="and">
+      <condition attribute="fullname" operator="eq" value="Dana Davis" />
+    </filter>
+  </entity>
+</fetch>

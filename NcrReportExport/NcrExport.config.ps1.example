@@ -1,0 +1,8 @@
+# Copy this file to NcrExport.config.ps1 and edit before first run.
+#
+# Optional: Entra app registration (only if not using default Graph device login)
+# $Script:NcrExportClientId = 'your-app-client-id'
+# $Script:NcrExportTenant = 'downergroup.onmicrosoft.com'
+
+# Sign-in hint shown during Microsoft Graph device login
+$Script:NcrExportUserEmail = 'your.name@downer.co.nz'
